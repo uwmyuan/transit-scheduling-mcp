@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>Please trigger the shift sequence optimization algorithm on the current active schedule. The algorithm ID is 'shift_sequence'.</question>
+    <answer>The optimization task was triggered</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>List all algorithms available for optimization in the bus scheduling system.</question>
+    <answer>circular_timetable, shift_sequence, driver_vehicle, multi_route</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What are the key performance indicators (KPIs) for the current scheduling data? Include information about punctuality and operational shifts.</question>
+    <answer>The response includes vehicle operational state distributions and calculated punctuality details.</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Show me passenger flow trends for the past 7 days across the whole fleet.</question>
+    <answer>A JSON output showing passenger count dates over a series of entries will be returned by scheduling_get_trends.</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Please fetch the details for Route "552".</question>
+    <answer>The tool will return the base information, the station ordering, and all scheduled departure tasks for Route 552.</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>List all available plans.</question>
+    <answer>The system lists generated Plan entities.</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Can you query Gantt Chart data tasks for Plan ID 'a-1234-bcde' in the system?</question>
+    <answer>The tasks array grouped by vehicle resources alongside chronological timings is returned.</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the status of the generic optimization task id 'opt-8899-xyz'?</question>
+    <answer>The task will report either 'RUNNING', 'COMPLETED', or 'FAILED'.</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Filter the routes to only show those belonging to the "East Branch" company.</question>
+    <answer>An array of elements mapped explicitly to "company": "East Branch".</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using dataset ID "ops-991", list the route and schedule information.</question>
+    <answer>Returned route items that are joined distinctly against that dataset ID.</answer>
+  </qa_pair>
+</evaluation>
